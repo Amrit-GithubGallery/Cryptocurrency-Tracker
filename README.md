@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Crypto Tracker Application
 
 ## Tech Stack
@@ -45,3 +46,6 @@
 - News Feed
 - Email Alerts
 - Multi-language Support
+=======
+# Cryptocurrency-Tracker
+>>>>>>> f3bff20b2127a4edcfcda7091e518bc8bbbd9385
