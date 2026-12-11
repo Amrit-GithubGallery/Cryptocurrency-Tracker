@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Crypto Tracker Application
 
 ## Tech Stack
